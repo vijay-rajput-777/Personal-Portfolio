@@ -1,5 +1,5 @@
 // Sab text aur links yahin se badlo. Components ko chhune ki zarurat nahi.
-export const email = 'virajrajput7861ag@gmail.com'
+export const email = 'vijaykumar777viraj@gmail.com'
 
 export const socials = [
   { id: 'email', label: 'Email', value: email, href: `mailto:${email}` },

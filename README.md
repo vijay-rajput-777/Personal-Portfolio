@@ -183,7 +183,7 @@ I'm open to opportunities, collaborations, and interesting projects where I can 
 
 - **Name:** Vijay Kumar
 - **Role:** Full Stack Developer
-- **Email:** [vijaykumar777viarj@gmail.com](mailto:vijaykumar777viraj@gmail.com)
+- **Email:** [vijaykumar777viraj@gmail.com](mailto:vijaykumar777viraj@gmail.com)
 - **GitHub:** [vijay-rajput-777](https://github.com/vijay-rajput-777)
 - **LinkedIn:** [Vijay Kumar](https://www.linkedin.com/in/vijayrajput07/)
 
