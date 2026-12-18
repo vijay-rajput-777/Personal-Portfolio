@@ -1,0 +1,24 @@
+.ct{background:var(--paper)}
+.ct-title{font-size:clamp(2.2rem,5vw,4.2rem);max-width:none;margin-bottom:14px}
+.ct-title em{font-style:normal;color:var(--teal)}
+.ct-sub{font-size:1.05rem;opacity:.75;margin-bottom:40px;max-width:60ch}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,3vw,32px);align-items:start}
+.ct-cards{list-style:none;padding:0;display:grid;gap:18px}
+.ct-card{display:flex;align-items:center;gap:18px;padding:20px 22px;border-radius:18px;background:#fff;border:1px solid rgba(0,18,25,.1);box-shadow:0 8px 22px rgba(0,18,25,.1);text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s,border-color .25s}
+.ct-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,95,115,.22);border-color:var(--teal)}
+.ct-ic{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--ink);transition:background .25s,color .25s}
+.ct-card:hover .ct-ic{background:var(--teal);border-color:var(--teal);color:var(--paper)}
+.ct-ic svg{width:19px;height:19px}
+.ct-card small{display:block;font-size:.78rem;opacity:.6;text-transform:uppercase;letter-spacing:.06em}
+.ct-card strong{display:block;font-size:clamp(.95rem,1.7vw,1.3rem);font-weight:600;overflow-wrap:anywhere}
+.ct-form{display:grid;gap:18px;padding:clamp(20px,3vw,34px);border-radius:22px;background:#fff;border:1px solid rgba(0,95,115,.2)}
+.ct-form .row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ct-form label{display:grid;gap:8px;font:800 .72rem Manrope,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+.ct-form input,.ct-form textarea{font:400 .95rem Manrope,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink);padding:14px 16px;border-radius:14px;border:1px solid rgba(0,95,115,.22);background:rgba(0,95,115,.05);width:100%;resize:vertical;transition:border-color .2s,box-shadow .2s}
+.ct-form input:focus,.ct-form textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(0,95,115,.2)}
+.ct-form button{font:800 .95rem Manrope,sans-serif;padding:17px;border-radius:14px;border:0;background:var(--teal);color:var(--paper);cursor:pointer;transition:transform .2s,opacity .2s}
+.ct-form button:hover:not(:disabled){transform:translateY(-3px)}
+.ct-form button:disabled{opacity:.35;cursor:not-allowed}
+.ct-msg{min-height:1.4em;font-size:.9rem}.ct-msg a{color:var(--teal);font-weight:800}
+@media(max-width:860px){.ct-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.ct-form .row{grid-template-columns:1fr}.ct-card{padding:16px}}

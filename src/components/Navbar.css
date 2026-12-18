@@ -1,0 +1,11 @@
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,5vw,70px)}
+/* Upar se dark, neeche fade hota hua. Blur se piche ka text padhne me aata hai */
+nav::before{content:"";position:absolute;inset:0 0 -24px 0;z-index:-1;pointer-events:none;background:linear-gradient(var(--ink) 35%,rgba(0,18,25,0));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.logo{font:400 1.7rem Anton,Impact,sans-serif;text-transform:uppercase;text-decoration:none;color:var(--paper);display:flex;align-items:center;gap:12px;letter-spacing:.02em}
+.logo img{width:50px;height:50px;border-radius:50%;display:block}
+.nl{display:flex;gap:clamp(14px,3.5vw,44px)}
+.nl a{font:800 .78rem Manrope;text-transform:uppercase;text-decoration:none;color:var(--paper);transition:opacity .2s}.nl a:hover{opacity:.55}
+.lt{display:flex;border:1px solid rgba(248,249,250,.3);text-decoration:none;color:var(--paper);font:800 .72rem Manrope;text-transform:uppercase;background:var(--ink)}
+.lt i{background:var(--teal);width:26px;display:grid;place-items:center;font-style:normal;transition:width .25s}.lt:hover i{width:40px}.lt span{padding:7px 14px}
+@media(max-width:860px){.nl{display:none}}
+@media(max-width:420px){nav{padding:12px 14px}.logo{font-size:1.25rem;gap:9px}.logo img{width:40px;height:40px}.lt span{padding:6px 10px;font-size:.66rem}}

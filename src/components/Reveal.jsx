@@ -1,0 +1,19 @@
+import { useEffect, useRef } from 'react'
+
+// Scroll par element ko neeche se upar laata hai.
+export default function Reveal({ as: Tag = 'div', delay = 0, className = '', children, ...rest }) {
+  const ref = useRef(null)
+  useEffect(() => {
+    const el = ref.current
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { el.classList.add('in'); io.disconnect(); setTimeout(() => { el.style.transitionDelay = '0ms' }, delay + 800) }
+    }, { threshold: 0.12 })
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  return (
+    <Tag ref={ref} className={`rv ${className}`} style={{ transitionDelay: `${delay}ms` }} {...rest}>
+      {children}
+    </Tag>
+  )
+}

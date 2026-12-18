@@ -1,0 +1,5 @@
+
+.mq{background:var(--teal);color:var(--paper);overflow:hidden;padding:20px 0;white-space:nowrap;position:relative;z-index:5}
+.mq div{display:inline-block;animation:mq 28s linear infinite;font:400 clamp(1.4rem,3vw,2.4rem) Anton;text-transform:uppercase}
+.mq span{margin:0 22px;color:var(--ink)}
+@keyframes mq{to{transform:translateX(-50%)}}

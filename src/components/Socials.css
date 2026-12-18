@@ -1,0 +1,4 @@
+.socials{list-style:none;padding:0;display:flex;gap:10px}
+.socials a{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;border:1px solid currentColor;color:inherit;opacity:.85;transition:background .25s,color .25s,transform .25s,opacity .25s,border-color .25s}
+.socials a:hover{background:var(--teal);border-color:var(--teal);color:var(--paper);transform:translateY(-3px);opacity:1}
+.socials svg{width:17px;height:17px}

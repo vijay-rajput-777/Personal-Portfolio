@@ -1,0 +1,7 @@
+.av-orb,.av-fig{position:fixed;margin:0;padding:0}
+/* z-index navbar (50) se neeche, baaki sab (marquee, cards) se upar */
+.av-orb{z-index:40;border-radius:50%;pointer-events:none;background:linear-gradient(160deg,var(--teal) 8%,var(--ink) 92%);animation:av-pop 1.2s cubic-bezier(.2,.9,.2,1) both}
+@keyframes av-pop{from{transform:scale(.4);opacity:0}}
+.av-fig{z-index:41;overflow:hidden;border:0;background:none;display:block;cursor:pointer}
+.av-fig img{position:absolute;display:block;max-width:none;height:auto;animation:av-rise 1.2s .2s cubic-bezier(.2,.9,.2,1) both}
+@keyframes av-rise{from{transform:translateY(40%);opacity:0}}
